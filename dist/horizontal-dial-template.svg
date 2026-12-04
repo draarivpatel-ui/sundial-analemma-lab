@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="130.000mm" height="110.000mm" viewBox="0 0 130.000 110.000">
+  <title>SundialAnalemmaLab horizontal dial template, latitude 45.00 degrees</title>
+  <desc>Hour lines use tan(theta_H)=sin(phi)tan(15 degrees H). Positive H is after apparent solar noon.</desc>
+  <rect x="15.000" y="15.000" width="100.000" height="66.000" fill="none" stroke="#111" stroke-width="0.45"/>
+  <circle cx="65.000" cy="48.000" r="6" fill="none" stroke="#111" stroke-width="0.35"/>
+  <line data-hour="6" data-angle-deg="-90.000000" x1="65.000" y1="48.000" x2="127.908" y2="48.000" stroke="#111" stroke-width="0.32"/>
+  <text x="132.908" y="49.500" font-family="serif" font-size="4" text-anchor="middle" fill="#111">6</text>
+  <line data-hour="7" data-angle-deg="-69.246429" x1="65.000" y1="48.000" x2="123.826" y2="25.708" stroke="#111" stroke-width="0.32"/>
+  <line data-hour="8" data-angle-deg="-50.768480" x1="65.000" y1="48.000" x2="113.729" y2="8.213" stroke="#111" stroke-width="0.32"/>
+  <line data-hour="9" data-angle-deg="-35.264390" x1="65.000" y1="48.000" x2="101.320" y2="-3.364" stroke="#111" stroke-width="0.32"/>
+  <text x="104.207" y="-5.947" font-family="serif" font-size="4" text-anchor="middle" fill="#111">9</text>
+  <line data-hour="10" data-angle-deg="-22.207654" x1="65.000" y1="48.000" x2="88.777" y2="-10.242" stroke="#111" stroke-width="0.32"/>
+  <line data-hour="11" data-angle-deg="-10.728583" x1="65.000" y1="48.000" x2="76.711" y2="-13.809" stroke="#111" stroke-width="0.32"/>
+  <line data-hour="12" data-angle-deg="0.000000" x1="65.000" y1="48.000" x2="65.000" y2="-14.908" stroke="#111" stroke-width="0.32"/>
+  <text x="65.000" y="-18.408" font-family="serif" font-size="4" text-anchor="middle" fill="#111">12</text>
+  <line data-hour="13" data-angle-deg="10.728583" x1="65.000" y1="48.000" x2="53.289" y2="-13.809" stroke="#111" stroke-width="0.32"/>
+  <line data-hour="14" data-angle-deg="22.207654" x1="65.000" y1="48.000" x2="41.223" y2="-10.242" stroke="#111" stroke-width="0.32"/>
+  <line data-hour="15" data-angle-deg="35.264390" x1="65.000" y1="48.000" x2="28.680" y2="-3.364" stroke="#111" stroke-width="0.32"/>
+  <text x="25.793" y="-5.947" font-family="serif" font-size="4" text-anchor="middle" fill="#111">15</text>
+  <line data-hour="16" data-angle-deg="50.768480" x1="65.000" y1="48.000" x2="16.271" y2="8.213" stroke="#111" stroke-width="0.32"/>
+  <line data-hour="17" data-angle-deg="69.246429" x1="65.000" y1="48.000" x2="6.174" y2="25.708" stroke="#111" stroke-width="0.32"/>
+  <line data-hour="18" data-angle-deg="90.000000" x1="65.000" y1="48.000" x2="2.092" y2="48.000" stroke="#111" stroke-width="0.32"/>
+  <text x="-2.908" y="49.500" font-family="serif" font-size="4" text-anchor="middle" fill="#111">18</text>
+  <line x1="65.000" y1="15.000" x2="65.000" y2="81.000" stroke="#777" stroke-width="0.18" stroke-dasharray="2 1"/>
+  <text x="65.000" y="106.000" font-family="serif" font-size="4" text-anchor="middle" fill="#111">Horizontal dial phi=45.00 deg; align noon line north-south</text>
+</svg>

@@ -1,0 +1,238 @@
+{
+  "generator": "SundialAnalemmaLab pure-Node binary STL generator",
+  "units": "millimeters",
+  "params": {
+    "latitude": 45,
+    "clearance": 0.35,
+    "wallThickness": 2.4,
+    "bedX": 180,
+    "bedY": 180,
+    "gridStep": 0.8,
+    "plateWidth": 100,
+    "plateDepth": 66,
+    "plateThickness": 5,
+    "grooveWidth": 1.2,
+    "grooveDepth": 1.1,
+    "hubRadius": 6,
+    "gnomonLength": 64,
+    "gnomonThickness": 3,
+    "cradleWidth": 60,
+    "cradleHeight": 34,
+    "cradleThickness": 3,
+    "detentDepth": 2.4,
+    "detentRadius": 2.4,
+    "plaqueWidth": 52,
+    "plaqueDepth": 38,
+    "plaqueThickness": 4.5,
+    "embossHeight": 1
+  },
+  "files": [
+    {
+      "file": "horizontal-dial-plate.stl",
+      "triangles": 42332,
+      "role": "horizontal-dial-plate"
+    },
+    {
+      "file": "latitude-gnomon-blade.stl",
+      "triangles": 8,
+      "role": "latitude-gnomon-blade"
+    },
+    {
+      "file": "cradle-left-index-plate.stl",
+      "triangles": 328,
+      "role": "cradle-left"
+    },
+    {
+      "file": "cradle-right-index-plate.stl",
+      "triangles": 328,
+      "role": "cradle-right"
+    },
+    {
+      "file": "tilt-cradle-base.stl",
+      "triangles": 12,
+      "role": "tilt-cradle-base"
+    },
+    {
+      "file": "analemma-eot-plaque.stl",
+      "triangles": 12932,
+      "role": "analemma-eot-correction-plaque"
+    },
+    {
+      "file": "print-bed-kit-180mm.stl",
+      "triangles": 55940,
+      "role": "packed print bed arrangement"
+    },
+    {
+      "file": "horizontal-dial-template.svg",
+      "role": "dial template"
+    },
+    {
+      "file": "analemma-eot-template.svg",
+      "role": "analemma correction template"
+    }
+  ],
+  "checks": {
+    "valid": true,
+    "totalTriangles": 55940,
+    "designRules": {
+      "clearanceMm": 0.35,
+      "clearancePass": true,
+      "structuralWallMm": 2.4,
+      "structuralWallPass": true,
+      "remainingPlateWallMm": 3.9,
+      "fdmFeaturePass": true,
+      "bedLimitMm": {
+        "x": 180,
+        "y": 180
+      },
+      "bedLimitPass": true,
+      "latitudeDetents": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "latitudeRangePass": true
+    },
+    "individualBedPass": true,
+    "packedBedPass": true,
+    "packedBounds": {
+      "xMin": 5,
+      "xMax": 180,
+      "yMin": 6,
+      "yMax": 162,
+      "zMin": 0,
+      "zMax": 5.5,
+      "width": 175,
+      "depth": 156,
+      "height": 5.5
+    },
+    "meshes": [
+      {
+        "name": "horizontal-dial-plate",
+        "valid": true,
+        "manifold": true,
+        "triangleCount": 42332,
+        "degenerateTriangles": 0,
+        "closedVolume": 32301.640481929502,
+        "positiveVolume": true,
+        "bounds": {
+          "xMin": -50,
+          "xMax": 50,
+          "yMin": -33,
+          "yMax": 33,
+          "zMin": 0,
+          "zMax": 5,
+          "width": 100,
+          "depth": 66,
+          "height": 5
+        }
+      },
+      {
+        "name": "latitude-gnomon-blade",
+        "valid": true,
+        "manifold": true,
+        "triangleCount": 8,
+        "degenerateTriangles": 0,
+        "closedVolume": 3072,
+        "positiveVolume": true,
+        "bounds": {
+          "xMin": 0,
+          "xMax": 45.254833995939045,
+          "yMin": 0,
+          "yMax": 45.25483399593904,
+          "zMin": -1.5,
+          "zMax": 1.5,
+          "width": 45.254833995939045,
+          "depth": 45.25483399593904,
+          "height": 3
+        }
+      },
+      {
+        "name": "cradle-left-latitude-index-plate",
+        "valid": true,
+        "manifold": true,
+        "triangleCount": 328,
+        "degenerateTriangles": 0,
+        "closedVolume": 5344.400063361965,
+        "positiveVolume": true,
+        "bounds": {
+          "xMin": 0,
+          "xMax": 60,
+          "yMin": 0,
+          "yMax": 31,
+          "zMin": -1.5,
+          "zMax": 1.5,
+          "width": 60,
+          "depth": 31,
+          "height": 3
+        }
+      },
+      {
+        "name": "cradle-right-latitude-index-plate",
+        "valid": true,
+        "manifold": true,
+        "triangleCount": 328,
+        "degenerateTriangles": 0,
+        "closedVolume": 5344.400063361965,
+        "positiveVolume": true,
+        "bounds": {
+          "xMin": 0,
+          "xMax": 60,
+          "yMin": 0,
+          "yMax": 31,
+          "zMin": -1.5,
+          "zMax": 1.5,
+          "width": 60,
+          "depth": 31,
+          "height": 3
+        }
+      },
+      {
+        "name": "tilt-cradle-base",
+        "valid": true,
+        "manifold": true,
+        "triangleCount": 12,
+        "degenerateTriangles": 0,
+        "closedVolume": 7440,
+        "positiveVolume": true,
+        "bounds": {
+          "xMin": -31,
+          "xMax": 31,
+          "yMin": -15,
+          "yMax": 15,
+          "zMin": 0,
+          "zMax": 4,
+          "width": 62,
+          "depth": 30,
+          "height": 4
+        }
+      },
+      {
+        "name": "analemma-eot-correction-plaque",
+        "valid": true,
+        "manifold": true,
+        "triangleCount": 12932,
+        "degenerateTriangles": 0,
+        "closedVolume": 9265.033333333155,
+        "positiveVolume": true,
+        "bounds": {
+          "xMin": -26,
+          "xMax": 26,
+          "yMin": -19,
+          "yMax": 19,
+          "zMin": 0,
+          "zMax": 5.5,
+          "width": 52,
+          "depth": 38,
+          "height": 5.5
+        }
+      }
+    ]
+  }
+}

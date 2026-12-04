@@ -1,4 +1,3 @@
-dist/
 openscad/__compilecheck.stl
 *.log
 .DS_Store
