@@ -1,0 +1,14 @@
+{
+  "name": "sundial-analemma-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Equation-of-Time equatorial and horizontal sundial CAD kit with zero runtime dependencies",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "generate": "node src/generate-stl.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {},
+  "devDependencies": {}
+}
