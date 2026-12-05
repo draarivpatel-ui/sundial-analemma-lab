@@ -198,8 +198,8 @@
     if (signedArea(polygon) < 0) polygon = polygon.slice().reverse();
     if (polygonSelfIntersections(polygon).length > 0) throw new Error('polygon self-intersection detected before extrusion');
     const capTriangles = triangulatePolygon(polygon);
-    const zFront = depth / 2;
-    const zBack = -depth / 2;
+    const zFront = depth;
+    const zBack = 0;
     const front = polygon.map((p) => ({ x: p.x, y: p.y, z: zFront }));
     const back = polygon.map((p) => ({ x: p.x, y: p.y, z: zBack }));
     const triangles = [];
@@ -467,9 +467,9 @@
   function packKitMeshes(kit) {
     return [
       translateMesh(kit.horizontalPlate, 55, 129, 0, 'packed-horizontal-dial-plate'),
-      translateMesh(kit.gnomon, 5, 6, kit.params.gnomonThickness / 2, 'packed-latitude-gnomon'),
-      translateMesh(kit.cradleLeft, 56, 6, kit.params.cradleThickness / 2, 'packed-cradle-left'),
-      translateMesh(kit.cradleRight, 56, 42, kit.params.cradleThickness / 2, 'packed-cradle-right'),
+      translateMesh(kit.gnomon, 5, 6, 0, 'packed-latitude-gnomon'),
+      translateMesh(kit.cradleLeft, 56, 6, 0, 'packed-cradle-left'),
+      translateMesh(kit.cradleRight, 56, 42, 0, 'packed-cradle-right'),
       translateMesh(kit.cradleBase, 149, 22, 0, 'packed-cradle-base'),
       translateMesh(kit.analemmaPlaque, 144, 129, 0, 'packed-analemma-plaque')
     ];

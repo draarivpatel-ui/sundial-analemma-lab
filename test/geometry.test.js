@@ -36,6 +36,7 @@ test('all generated kit meshes are finite, watertight, nondegenerate, and positi
     assert.equal(report.degenerateTriangles, 0, mesh.name);
     assert.equal(report.positiveVolume, true, mesh.name);
     assert.ok(report.closedVolume > 0, mesh.name);
+    assert.equal(report.bounds.zMin, 0, mesh.name);
     assert.ok(report.triangleCount >= 8, mesh.name);
   }
 });
